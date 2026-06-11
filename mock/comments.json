@@ -1,0 +1,992 @@
+[
+  {
+    "id": "comment-001",
+    "verseId": "verse-001",
+    "date": "2026-06-11",
+    "content": "今日抄写《金刚经》第十品，深感佛说一切法皆是虚妄，不应执着。抄写时忽然明白了，所谓修行就是在日常每一个念头中观照自己，不被外境所转。阿弥陀佛，愿以此功德回向法界众生。",
+    "createdAt": 1781144691000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha1",
+    "userName": "善行者"
+  },
+  {
+    "id": "comment-002",
+    "verseId": "verse-002",
+    "date": "2026-06-11",
+    "content": "抄写《心经》三遍，每一遍都有不同的感悟。今天特别对\"心无挂碍，无挂碍故，无有恐怖\"有了更深的体会。生活中许多烦恼都是因为挂碍太多，放下执着，才能获得真正的自在。",
+    "createdAt": 1781140000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha2",
+    "userName": "念佛人"
+  },
+  {
+    "id": "comment-003",
+    "verseId": "verse-003",
+    "date": "2026-06-10",
+    "content": "今日抄《法华经》，经云：\"尔时世尊从三昧起，告舍利弗：诸佛智慧，甚深无量。\"深感佛法浩瀚，自己所知甚少。唯有精进修行，才能渐渐领悟佛的真实义。愿与同修道友共勉。",
+    "createdAt": 1781054691000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha3",
+    "userName": "清净心"
+  },
+  {
+    "id": "comment-004",
+    "verseId": "verse-004",
+    "date": "2026-06-10",
+    "content": "《地藏经》抄到第六品，看到地藏菩萨的大愿，不禁落泪。\"地狱不空，誓不成佛\"，这是何等的悲心！自己平时遇到一点小困难就退缩，真是惭愧。愿学金地藏菩萨，发大心，立大愿。",
+    "createdAt": 1781050000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha4",
+    "userName": "菩提心"
+  },
+  {
+    "id": "comment-005",
+    "verseId": "verse-005",
+    "date": "2026-06-09",
+    "content": "抄《楞严经》，经文云：\"若能转物，即同如来。\"抄到此处，忽然有省。我们平时都是被物所转，见到好看的就贪，听到不好听的就嗔。若能转变心境，不被外境影响，那就是真正的功夫。",
+    "createdAt": 1780968291000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha5",
+    "userName": "般若智"
+  },
+  {
+    "id": "comment-006",
+    "verseId": "verse-001",
+    "date": "2026-06-09",
+    "content": "今天再次抄写《金刚经》，发现每次抄的感受都不一样。以前执着于经文的文字相，现在慢慢体会到\"凡所有相，皆是虚妄\"的道理。抄写时心如止水，笔锋自然流畅，这就是修行的好处吧。",
+    "createdAt": 1780960000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha6",
+    "userName": "法喜充满"
+  },
+  {
+    "id": "comment-007",
+    "verseId": "verse-006",
+    "date": "2026-06-08",
+    "content": "《药师经》云：\"愿我来世得菩提时，身如琉璃，内外明彻，净无瑕秽。\"抄到此处，心中无比向往。药师佛的十二大愿，每一愿都是为了利益众生。愿我也能像药师佛一样，发愿度化一切有情。",
+    "createdAt": 1780881891000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha7",
+    "userName": "禅悦为食"
+  },
+  {
+    "id": "comment-008",
+    "verseId": "verse-007",
+    "date": "2026-06-08",
+    "content": "抄写《普贤行愿品》，十大愿王导归极乐。普贤菩萨的愿力真是不可思议，每一愿都是尽虚空遍法界。对比自己的小心量，真是惭愧。愿常诵此经，扩大心量，与普贤菩萨同愿同行。",
+    "createdAt": 1780870000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha8",
+    "userName": "念佛三昧"
+  },
+  {
+    "id": "comment-009",
+    "verseId": "verse-002",
+    "date": "2026-06-07",
+    "content": "今天抄《心经》，对\"色即是空，空即是色\"有了新的理解。以前总觉得空是什么都没有，现在才知道，空不是断灭，而是缘起性空。一切现象当下就是空性，不必离相另外求空。感恩诸佛菩萨的加持！",
+    "createdAt": 1780795491000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha9",
+    "userName": "看破放下"
+  },
+  {
+    "id": "comment-010",
+    "verseId": "verse-008",
+    "date": "2026-06-07",
+    "content": "《阿弥陀经》云：\"从是西方，过十万亿佛土，有世界名曰极乐。\"每次抄到此处，都心生向往。极乐世界的种种庄严，都是阿弥陀佛的愿力所成。愿我临终时，佛力加持，往生净土，见佛闻法，永不退转。",
+    "createdAt": 1780780000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha10",
+    "userName": "自在随缘"
+  },
+  {
+    "id": "comment-011",
+    "verseId": "verse-009",
+    "date": "2026-06-06",
+    "content": "今日抄写《观世音菩萨普门品》，深感观音菩萨的大慈大悲。\"应以何身得度者，即现何身而为说法\"，这种随类示现的方便，真是不可思议。愿我也能学习观音菩萨，发菩提心，利益众生。",
+    "createdAt": 1780709091000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha11",
+    "userName": "一心念佛"
+  },
+  {
+    "id": "comment-012",
+    "verseId": "verse-010",
+    "date": "2026-06-06",
+    "content": "《华严经》云：\"若人欲了知，三世一切佛，应观法界性，一切唯心造。\"抄到此处，恍然大悟。原来我们所处的世界，都是自心所现。要改变外境，首先要改变自己的内心。心净则国土净，心平则天下平。",
+    "createdAt": 1780698000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha12",
+    "userName": "花开见佛"
+  },
+  {
+    "id": "comment-013",
+    "verseId": "verse-003",
+    "date": "2026-06-05",
+    "content": "再抄《法华经》，对\"开权显实\"有了更深的理解。佛说种种方便法门，都是为了引导众生入佛知见。正如经中所说：\"唯此一事实，余二则非真。\"感恩佛的慈悲，善巧方便度化我们这些刚强众生。",
+    "createdAt": 1780622691000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha13",
+    "userName": "莲池海会"
+  },
+  {
+    "id": "comment-014",
+    "verseId": "verse-004",
+    "date": "2026-06-05",
+    "content": "《地藏经》云：\"若有众生，恭敬礼拜地藏菩萨，乃至一七日，莫退初心，命终之后，定生佛前。\"地藏菩萨的功德真是不可思议。我发愿每日礼拜地藏菩萨，读诵《地藏经》，消除业障，增长善根。",
+    "createdAt": 1780610000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha14",
+    "userName": "往生西方"
+  },
+  {
+    "id": "comment-015",
+    "verseId": "verse-011",
+    "date": "2026-06-04",
+    "content": "抄写《大势至菩萨念佛圆通章》，经文云：\"若众生心，忆佛念佛，现前当来，必定见佛，去佛不远。\"念佛的法门真是殊胜，不需要参禅打坐，只要一句佛号念到底，就能往生净土，见佛闻法。",
+    "createdAt": 1780536291000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha15",
+    "userName": "阿弥陀佛"
+  },
+  {
+    "id": "comment-016",
+    "verseId": "verse-012",
+    "date": "2026-06-04",
+    "content": "《六祖坛经》云：\"菩提本无树，明镜亦非台。本来无一物，何处惹尘埃。\"六祖的开示真是直指人心，见性成佛。我们本来就是佛，只是被妄想执着覆盖了。只要回光返照，识自本心，就能见性成佛。",
+    "createdAt": 1780520000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha16",
+    "userName": "观音菩萨"
+  },
+  {
+    "id": "comment-017",
+    "verseId": "verse-005",
+    "date": "2026-06-03",
+    "content": "再抄《楞严经》，对\"反闻闻自性\"有了新的体会。我们平时都是向外攀缘，听外面的声音，看外面的境界。如果能反过来，听闻自己的闻性，就能找到真心。这就是观音菩萨的圆通法门，真是不可思议。",
+    "createdAt": 1780449891000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha17",
+    "userName": "大势至"
+  },
+  {
+    "id": "comment-018",
+    "verseId": "verse-013",
+    "date": "2026-06-03",
+    "content": "《维摩诘经》云：\"佛国者，非是国土，但作菩萨行，即是佛国。\"原来佛国不是在遥远的地方，而是在我们当下的发心和行动中。只要我们行菩萨道，广度众生，当下就是佛国净土。",
+    "createdAt": 1780430000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha18",
+    "userName": "普贤菩萨"
+  },
+  {
+    "id": "comment-019",
+    "verseId": "verse-001",
+    "date": "2026-06-02",
+    "content": "《金刚经》云：\"应无所住而生其心。\"这句话真是修行的核心。无所住就是不执着，生其心就是生菩提心、慈悲心。修行不是什么都不做，而是在做一切事时，不执着于相，不住于相，这就是真正的修行。",
+    "createdAt": 1780363491000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha19",
+    "userName": "文殊师利"
+  },
+  {
+    "id": "comment-020",
+    "verseId": "verse-014",
+    "date": "2026-06-02",
+    "content": "抄写《圆觉经》，经文云：\"一切众生，种种幻化，皆生如来圆觉妙心。\"原来我们的一切烦恼妄想，都是从圆觉妙心中生起的。就像虚空中的云朵，虽然遮蔽了虚空，但虚空本身没有改变。只要认识到这一点，就能当下解脱。",
+    "createdAt": 1780350000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha20",
+    "userName": "地藏菩萨"
+  },
+  {
+    "id": "comment-021",
+    "verseId": "verse-006",
+    "date": "2026-06-01",
+    "content": "再抄《药师经》，对药师佛的愿力有了更深的体会。药师佛不仅能治身体的病，更能治心灵的病。我们平时的贪嗔痴，就是心灵的疾病。只要至诚称念药师佛名号，就能消灾免难，身心安乐。",
+    "createdAt": 1780277091000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha21",
+    "userName": "弥勒菩萨"
+  },
+  {
+    "id": "comment-022",
+    "verseId": "verse-015",
+    "date": "2026-06-01",
+    "content": "《楞伽经》云：\"佛语心为宗，无门为法门。\"佛法的核心就是心地法门。所有的经典，都是为了让我们明心见性。抄写经文时，要反观自心，不要执着于文字。依义不依语，依智不依识。",
+    "createdAt": 1780260000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha22",
+    "userName": "韦陀菩萨"
+  },
+  {
+    "id": "comment-023",
+    "verseId": "verse-007",
+    "date": "2026-05-31",
+    "content": "《普贤行愿品》云：\"虚空界尽，我礼乃尽。以虚空界不可尽故，我此礼敬无有穷尽。\"普贤菩萨的愿力真是广大无边。我们礼敬诸佛，也要像普贤菩萨一样，尽未来际，无有疲厌。",
+    "createdAt": 1780190691000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha23",
+    "userName": "伽蓝菩萨"
+  },
+  {
+    "id": "comment-024",
+    "verseId": "verse-016",
+    "date": "2026-05-31",
+    "content": "抄写《大智度论》，龙树菩萨云：\"佛法大海，信为能入，智为能度。\"学佛首先要有信心，然后要有智慧。没有信心，就不能入佛法之门；没有智慧，就不能度脱生死烦恼。愿我福慧双修，信愿具足。",
+    "createdAt": 1780175000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha24",
+    "userName": "护法居士"
+  },
+  {
+    "id": "comment-025",
+    "verseId": "verse-002",
+    "date": "2026-05-30",
+    "content": "今天抄《心经》，对\"不生不灭，不垢不净，不增不减\"有了新的理解。我们的真心本性，本来就是这样的。只是因为妄想执着，才有了生灭、垢净、增减的分别。只要放下这些分别，就能回归本来面目。",
+    "createdAt": 1780104291000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha25",
+    "userName": "在家菩萨"
+  },
+  {
+    "id": "comment-026",
+    "verseId": "verse-017",
+    "date": "2026-05-30",
+    "content": "《俱舍论》云：\"业决定一切，业力最胜强。\"因果是宇宙间最真实的法则。我们今天的遭遇，都是过去的业力所感；未来的命运，取决于现在的造作。所以要断恶修善，广积资粮，为未来的解脱打下基础。",
+    "createdAt": 1780090000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha26",
+    "userName": "出家僧众"
+  },
+  {
+    "id": "comment-027",
+    "verseId": "verse-008",
+    "date": "2026-05-29",
+    "content": "再抄《阿弥陀经》，对\"执持名号\"有了更深的体会。执持就是抓住不放，一句阿弥陀佛名号，要念到心里去，行住坐卧都不离开。念到一心不乱，就能与佛相应，决定往生净土。",
+    "createdAt": 1780017891000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha27",
+    "userName": "佛弟子"
+  },
+  {
+    "id": "comment-028",
+    "verseId": "verse-018",
+    "date": "2026-05-29",
+    "content": "《中论》云：\"诸法不自生，亦不从他生，不共不无因，是故知无生。\"龙树菩萨的中观见，真是破尽一切邪见。一切法都是因缘和合而生，没有自性，当体即空。通达这个道理，就能远离有无二边，入于中道实相。",
+    "createdAt": 1780005000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha28",
+    "userName": "三宝弟子"
+  },
+  {
+    "id": "comment-029",
+    "verseId": "verse-009",
+    "date": "2026-05-28",
+    "content": "观音菩萨云：\"若有众生，多于贪瞋，常念恭敬观世音菩萨，便得离欲瞋。\"观音菩萨真是大慈大悲，只要我们至心称念，就能消业障，离烦恼。我发愿每日称念观音菩萨名号，愿菩萨慈悲加被，消除我的贪瞋痴心。",
+    "createdAt": 1779931491000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha29",
+    "userName": "正信佛子"
+  },
+  {
+    "id": "comment-030",
+    "verseId": "verse-019",
+    "date": "2026-05-28",
+    "content": "抄写《大乘起信论》，马鸣菩萨云：\"心生则种种法生，心灭则种种法灭。\"一切法都是从心生的。我们的心就像一个画家，画出了六道轮回的种种景象。如果能息灭妄心，就能回归本觉，出离生死。",
+    "createdAt": 1779918000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha30",
+    "userName": "修行者"
+  },
+  {
+    "id": "comment-031",
+    "verseId": "verse-010",
+    "date": "2026-05-27",
+    "content": "《华严经》云：\"忘失菩提心，修诸善法，是名魔业。\"这句话真是振聋发聩。修行最重要的是发菩提心，如果没有菩提心，即使做了很多善事，也只是人天福报，不能出离生死。愿我时时不忘菩提心，自利利他，同成佛道。",
+    "createdAt": 1779845091000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha31",
+    "userName": "念佛精进"
+  },
+  {
+    "id": "comment-032",
+    "verseId": "verse-020",
+    "date": "2026-05-27",
+    "content": "《百法明门论》讲遍行五法：作意、触、受、想、思。这些都是我们每天起心动念的过程。学习百法，让我更清楚地认识到自己的心念活动。修行就是要在这些细微的心念上下功夫，观照每一个念头，不被烦恼所转。",
+    "createdAt": 1779830000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha32",
+    "userName": "持戒清净"
+  },
+  {
+    "id": "comment-033",
+    "verseId": "verse-003",
+    "date": "2026-05-26",
+    "content": "《法华经》中，龙女献珠，当下成佛。这个公案告诉我们，修行不分男女，不分年龄，只要善根成熟，就能当下成佛。我们不要妄自菲薄，认为自己业障深重，不能成佛。只要精进修行，人人都有开悟的机会。",
+    "createdAt": 1779758691000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha33",
+    "userName": "布施波罗蜜"
+  },
+  {
+    "id": "comment-034",
+    "verseId": "verse-021",
+    "date": "2026-05-26",
+    "content": "抄写《瑜伽师地论》，弥勒菩萨详细解说了修行的次第。从五停心观开始，到见道、修道、究竟道，一步步引导我们走向解脱。修行不能好高骛远，要脚踏实地，从基础做起，循序渐进，才能有所成就。",
+    "createdAt": 1779745000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha34",
+    "userName": "忍辱仙人"
+  },
+  {
+    "id": "comment-035",
+    "verseId": "verse-004",
+    "date": "2026-05-25",
+    "content": "《地藏经》中，地藏菩萨在因地，为了救度母亲，发愿度尽众生。孝道是学佛的基础，一个连自己父母都不孝顺的人，怎么可能发菩提心度化一切众生呢？所以学佛首先要尽孝，然后把对父母的孝心，扩大到对一切众生的慈悲心。",
+    "createdAt": 1779672291000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha35",
+    "userName": "禅定行者"
+  },
+  {
+    "id": "comment-036",
+    "verseId": "verse-022",
+    "date": "2026-05-25",
+    "content": "《净土圣贤录》记载了很多往生净土的公案，有出家的僧人，也有在家的居士，有男人，也有女人，甚至有畜生往生的。这说明净土法门真是三根普被，利钝全收。只要我们信愿持名，决定往生。",
+    "createdAt": 1779658000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha36",
+    "userName": "智慧如海"
+  },
+  {
+    "id": "comment-037",
+    "verseId": "verse-011",
+    "date": "2026-05-24",
+    "content": "《念佛圆通章》云：\"都摄六根，净念相继，得三摩地，斯为第一。\"念佛的方法很简单，就是把六根收回来，不要向外攀缘，一心称念佛号，让净念相续不断。念到一心不乱，就能得念佛三昧，决定往生。",
+    "createdAt": 1779585891000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha37",
+    "userName": "功德无量"
+  },
+  {
+    "id": "comment-038",
+    "verseId": "verse-023",
+    "date": "2026-05-24",
+    "content": "《天台宗》的一心三观：空观、假观、中观。一切法当体即空，这是空观；因缘和合有种种现象，这是假观；空有不二，这是中观。通过一心三观，就能破除无明，显现三智，成就佛道。",
+    "createdAt": 1779570000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha38",
+    "userName": "福慧双修"
+  },
+  {
+    "id": "comment-039",
+    "verseId": "verse-012",
+    "date": "2026-05-23",
+    "content": "六祖云：\"佛法在世间，不离世间觉。离世觅菩提，恰如求兔角。\"修行不能脱离现实生活，要在日常生活中历事炼心。吃饭洗碗、待人接物，都是修行的道场。在烦恼中保持觉照，在尘劳中保持清净，这就是真修行。",
+    "createdAt": 1779499491000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha39",
+    "userName": "解行并进"
+  },
+  {
+    "id": "comment-040",
+    "verseId": "verse-024",
+    "date": "2026-05-23",
+    "content": "《禅宗公案》中，赵州禅师\"吃茶去\"，看似平淡，实则包含了很深的道理。修行就是要在当下的每一件小事中保持觉照，不要想东想西。该吃饭时吃饭，该睡觉时睡觉，这就是修行。",
+    "createdAt": 1779485000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha40",
+    "userName": "老实念佛"
+  },
+  {
+    "id": "comment-041",
+    "verseId": "verse-005",
+    "date": "2026-05-22",
+    "content": "《楞严经》云：\"当知虚空生汝心内，犹如片云点太清里，况诸世间在虚空耶？\"读到这里，深感心量之大。我们的真心本性，能包含整个虚空，更何况虚空中的世界呢？我们平时的心量太小了，只装得下自己的利益，真是惭愧。",
+    "createdAt": 1779413091000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha41",
+    "userName": "善财童子"
+  },
+  {
+    "id": "comment-042",
+    "verseId": "verse-025",
+    "date": "2026-05-22",
+    "content": "《密宗道次第论》讲述了密宗修行的次第。显密本来是一体的，没有高下之分。显宗是基础，密宗是方便。不论修显还是修密，都要从出离心、菩提心、正见开始，这三根本是修行的基础，不可或缺。",
+    "createdAt": 1779400000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha42",
+    "userName": "龙树菩萨"
+  },
+  {
+    "id": "comment-043",
+    "verseId": "verse-013",
+    "date": "2026-05-21",
+    "content": "维摩诘居士云：\"众生生病，是故我病。\"这种同体大悲的精神，真是我们学习的榜样。菩萨不为自己求安乐，但愿众生得离苦。我们修行也要发这样的菩提心，把自己的快乐分享给一切众生，把众生的痛苦自己承担。",
+    "createdAt": 1779326691000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha43",
+    "userName": "月称菩萨"
+  },
+  {
+    "id": "comment-044",
+    "verseId": "verse-026",
+    "date": "2026-05-21",
+    "content": "《菩提道次第广论》把整个佛法的修行次第，从下士道、中士道到上士道，讲得非常清楚。下士道求人天福报，中士道求个人解脱，上士道发菩提心，求成佛度众生。我们应该从上士道入手，发菩提心，修六度万行。",
+    "createdAt": 1779310000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha44",
+    "userName": "寂天菩萨"
+  },
+  {
+    "id": "comment-045",
+    "verseId": "verse-001",
+    "date": "2026-05-20",
+    "content": "《金刚经》云：\"若以色见我，以音声求我，是人行邪道，不能见如来。\"佛的法身是无相的，不能以色相见，不能以音声求。真正的见佛，是见自己的本性。心净则佛土净，见性则见佛。",
+    "createdAt": 1779240291000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha45",
+    "userName": "无著菩萨"
+  },
+  {
+    "id": "comment-046",
+    "verseId": "verse-027",
+    "date": "2026-05-20",
+    "content": "《因明入正理论》讲了辩论的方法和逻辑。学佛不能迷信，要理性地分析和思考。因明可以帮助我们建立正确的知见，破除外道的邪说，也可以帮助我们更好地理解佛法的义理。",
+    "createdAt": 1779225000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha46",
+    "userName": "世亲菩萨"
+  },
+  {
+    "id": "comment-047",
+    "verseId": "verse-014",
+    "date": "2026-05-19",
+    "content": "《圆觉经》云：\"一切障碍，即究竟觉。\"烦恼就是菩提，生死就是涅槃。我们不需要断除烦恼，只需要转变对烦恼的看法。当你认识到烦恼的本性是空性，烦恼当下就是菩提。这就是转烦恼成菩提的道理。",
+    "createdAt": 1779153891000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha47",
+    "userName": "马鸣菩萨"
+  },
+  {
+    "id": "comment-048",
+    "verseId": "verse-028",
+    "date": "2026-05-19",
+    "content": "《大乘庄严经论》讲述了菩萨的修行功德。菩萨修行六度万行，不是为了自己的解脱，而是为了利益一切众生。这种自利利他的精神，就是大乘佛法的核心。愿我也能学习菩萨的精神，发菩提心，行菩萨道。",
+    "createdAt": 1779138000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha48",
+    "userName": "陈那菩萨"
+  },
+  {
+    "id": "comment-049",
+    "verseId": "verse-006",
+    "date": "2026-05-18",
+    "content": "药师佛的第七愿：\"愿我来世得菩提时，若诸有情，众病逼切，无救无归，无医无药，无亲无家，贫穷多苦，我之名号，一经其耳，众病悉除，身心安乐。\"药师佛的愿力真是不可思议，只要至诚称念，就能消灾免难。",
+    "createdAt": 1779067491000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha49",
+    "userName": "法称菩萨"
+  },
+  {
+    "id": "comment-050",
+    "verseId": "verse-029",
+    "date": "2026-05-18",
+    "content": "《俱舍论》讲了世间和出世间的一切法。学习俱舍，可以帮助我们建立正确的宇宙观和人生观。了解世间的苦，才能生起出离心；了解出世间的乐，才能精进修行。愿我深入经藏，智慧如海。",
+    "createdAt": 1779050000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha50",
+    "userName": "佛护论师"
+  },
+  {
+    "id": "comment-051",
+    "verseId": "verse-007",
+    "date": "2026-05-17",
+    "content": "普贤菩萨的第五愿：\"随喜功德\"。随喜是对治嫉妒心的最好方法。看到别人行善，我们要由衷地随喜赞叹，不要有嫉妒心。随喜的功德和行善的功德是一样的，这是多么殊胜的方便法门啊！",
+    "createdAt": 1778981091000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha51",
+    "userName": "清辩论师"
+  },
+  {
+    "id": "comment-052",
+    "verseId": "verse-030",
+    "date": "2026-05-17",
+    "content": "《中观四百论》云：\"胜者为说愚，我今敬彼说。\"龙树菩萨的教诲，真是字字珠玑。中观的道理虽然深奥，但只要我们认真学习，反复思维，就能逐渐理解。愿我能通达中观正见，破除一切无明烦恼。",
+    "createdAt": 1778965000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha52",
+    "userName": "月官论师"
+  },
+  {
+    "id": "comment-053",
+    "verseId": "verse-002",
+    "date": "2026-05-16",
+    "content": "今天抄《心经》，忽然明白了\"无智亦无得\"的道理。我们修行，不要执着于有智慧可得，有功德可得。如果有了\"我在修行\"、\"我有功德\"的执着，那就不是真正的修行。应该是行所无事，修而无修，无修而修。",
+    "createdAt": 1778894691000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha53",
+    "userName": "安慧论师"
+  },
+  {
+    "id": "comment-054",
+    "verseId": "verse-031",
+    "date": "2026-05-16",
+    "content": "《唯识三十颂》云：\"由假说我法，有种种相转。\"一切法都是唯识所变，我们所认为的客观世界，其实都是自心的显现。通达唯识的道理，就能破除对外部世界的执着，认识到万法唯识的真相。",
+    "createdAt": 1778880000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha54",
+    "userName": "护法论师"
+  },
+  {
+    "id": "comment-055",
+    "verseId": "verse-008",
+    "date": "2026-05-15",
+    "content": "《阿弥陀经》云：\"不可以少善根福德因缘，得生彼国。\"往生净土需要三个条件：信、愿、行。信就是相信有极乐世界，有阿弥陀佛；愿就是愿意往生净土；行就是执持名号，专修净业。这三个条件缺一不可。",
+    "createdAt": 1778808291000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha55",
+    "userName": "戒贤论师"
+  },
+  {
+    "id": "comment-056",
+    "verseId": "verse-032",
+    "date": "2026-05-15",
+    "content": "《菩提心观释》讲述了如何发起和增长菩提心。菩提心是大乘佛法的根本，没有菩提心，所有的修行都只是人天小果。我们要常常观察众生的痛苦，思惟自己的母亲在恶道中受苦，这样就能生起强烈的菩提心。",
+    "createdAt": 1778795000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha56",
+    "userName": "亲光论师"
+  },
+  {
+    "id": "comment-057",
+    "verseId": "verse-009",
+    "date": "2026-05-14",
+    "content": "观音菩萨的三十二应身，随类度化众生。应以国王身得度者，即现国王身而为说法；应以比丘身得度者，即现比丘身而为说法。这种方便善巧，真是不可思议。我们也要学习观音菩萨，根据众生的根性，善巧方便地度化他们。",
+    "createdAt": 1778721891000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha57",
+    "userName": "智光论师"
+  },
+  {
+    "id": "comment-058",
+    "verseId": "verse-033",
+    "date": "2026-05-14",
+    "content": "《修行道地经》讲述了修行的次第和方法。从初发心开始，到修五停心观、四念处、四正勤、四如意足、五根、五力、七觉支、八正道，一步步引导我们走向解脱。修行要按照次第来，不能躐等，不能好高骛远。",
+    "createdAt": 1778708000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha58",
+    "userName": "师子光论师"
+  },
+  {
+    "id": "comment-059",
+    "verseId": "verse-010",
+    "date": "2026-05-13",
+    "content": "《华严经》善财童子五十三参，告诉我们修行要亲近善知识，向不同的善知识学习。每一位善知识都有不同的法门，我们要虚心学习，把所有善知识的功德都融入自己的相续中。这样才能快速成就佛道。",
+    "createdAt": 1778635491000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha59",
+    "userName": "法救论师"
+  },
+  {
+    "id": "comment-060",
+    "verseId": "verse-034",
+    "date": "2026-05-13",
+    "content": "《五事毗婆沙论》详细解释了一切有部的教义。学习这些论典，可以帮助我们深入理解佛法的义理，建立正确的知见。佛法的修学，解和行同样重要，有解无行是说食数宝，有行无解是盲修瞎练，解行并进才能有所成就。",
+    "createdAt": 1778620000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha60",
+    "userName": "觉天论师"
+  },
+  {
+    "id": "comment-061",
+    "verseId": "verse-003",
+    "date": "2026-05-12",
+    "content": "《法华经》中，佛为大迦叶授记，将来当成佛，号曰光明如来。这告诉我们，只要精进修行，人人都能成佛。声闻弟子虽然一开始只求自度，但最终都会回小向大，成就佛道。一佛乘的道理，真是不可思议。",
+    "createdAt": 1778549091000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha61",
+    "userName": "妙音菩萨"
+  },
+  {
+    "id": "comment-062",
+    "verseId": "verse-035",
+    "date": "2026-05-12",
+    "content": "《阿毗昙心论》是一部重要的论典，概括了一切有部的核心思想。学习这部论，可以帮助我们建立清晰的佛法概念，为进一步的学习打下坚实的基础。佛法的修学，基础很重要，基础打好了，上面的建筑才能稳固。",
+    "createdAt": 1778535000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha62",
+    "userName": "普明菩萨"
+  },
+  {
+    "id": "comment-063",
+    "verseId": "verse-004",
+    "date": "2026-05-11",
+    "content": "《地藏经》中，光目女为了救度母亲，发愿\"若我母永离三恶道，及斯下贱，乃至女人之身，永劫不受者，愿我自今日后，对清净莲华目如来像前，却后百千万亿劫中，应有世界，所有地狱及三恶道诸罪苦众生，誓愿救拔。\"这就是地藏菩萨的由来，这种大愿心，真是我们学习的榜样。",
+    "createdAt": 1778462691000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha63",
+    "userName": "药王菩萨"
+  },
+  {
+    "id": "comment-064",
+    "verseId": "verse-036",
+    "date": "2026-05-11",
+    "content": "《三法度论》以三法为框架，解释了佛法的核心教义。学佛要善于归纳总结，把复杂的教义用简单的方式概括起来，这样才容易受持。比如三法印、四圣谛、八正道、十二因缘，这些都是佛法的核心框架，要牢记在心。",
+    "createdAt": 1778450000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha64",
+    "userName": "药上菩萨"
+  },
+  {
+    "id": "comment-065",
+    "verseId": "verse-011",
+    "date": "2026-05-10",
+    "content": "《念佛圆通章》云：\"如子忆母，母忆子，若子逃逝，虽忆何为？子若忆母，如母忆时，母子历生，不相违远。\"念佛要像孩子想念母亲一样，时时刻刻把阿弥陀佛放在心里，这样才能与佛感应道交，决定往生。",
+    "createdAt": 1778376291000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha65",
+    "userName": "智积菩萨"
+  },
+  {
+    "id": "comment-066",
+    "verseId": "verse-037",
+    "date": "2026-05-10",
+    "content": "《发菩提心经论》讲述了菩提心的功德和利益。菩提心是大乘佛法的根本，是成佛的种子。如果没有菩提心，即使修了很多善行，也不能成为成佛的因。所以修行首先要发菩提心，而且要让菩提心永不退转。",
+    "createdAt": 1778360000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha66",
+    "userName": "香积菩萨"
+  },
+  {
+    "id": "comment-067",
+    "verseId": "verse-012",
+    "date": "2026-05-09",
+    "content": "六祖云：\"本来无一物，何处惹尘埃。\"这是顿悟的境界。但对于我们这些业障深重的凡夫来说，还是要从渐修开始。神秀大师的\"时时勤拂拭，勿使惹尘埃\"，对我们来说更相应。先有渐修的功夫，才能有顿悟的一天。",
+    "createdAt": 1778289891000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha67",
+    "userName": "宝积菩萨"
+  },
+  {
+    "id": "comment-068",
+    "verseId": "verse-038",
+    "date": "2026-05-09",
+    "content": "《大乘五蕴论》详细解释了五蕴的含义。五蕴就是我们的身心世界，是苦的积聚，是无我的。通过观察五蕴的苦、空、无常、无我，就能生起出离心，破除我执，进而获得解脱。五蕴观是佛教修行的重要方法。",
+    "createdAt": 1778275000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha68",
+    "userName": "华积菩萨"
+  },
+  {
+    "id": "comment-069",
+    "verseId": "verse-005",
+    "date": "2026-05-08",
+    "content": "《楞严经》中，佛说\"六根互用\"的境界。当我们修行到一定程度，六根就可以互用，眼睛可以听声音，耳朵可以看东西。这说明我们的真心本性是圆满的，六根只是真心的作用，真心本身不受六根的限制。",
+    "createdAt": 1778203491000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha69",
+    "userName": "金刚藏菩萨"
+  },
+  {
+    "id": "comment-070",
+    "verseId": "verse-039",
+    "date": "2026-05-08",
+    "content": "《辩中边论》辨析了中道义理，破除了边见。修行要远离常见和断见，远离有边和无边，行于中道。中道不是折中，而是如实了知诸法的实相。通达中道，就能破除一切无明烦恼，获得究竟解脱。",
+    "createdAt": 1778190000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha70",
+    "userName": "虚空藏菩萨"
+  },
+  {
+    "id": "comment-071",
+    "verseId": "verse-013",
+    "date": "2026-05-07",
+    "content": "维摩诘居士云：\"佛为增上慢人，说离淫怒痴为解脱耳。若无增上慢者，佛说淫怒痴性，即是解脱。\"这是何等的境界！对于有增上慢的人，佛说要远离淫怒痴；对于没有增上慢的人，佛说淫怒痴的本性就是解脱。烦恼即菩提，生死即涅槃。",
+    "createdAt": 1778117091000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha71",
+    "userName": "弥勒菩萨"
+  },
+  {
+    "id": "comment-072",
+    "verseId": "verse-040",
+    "date": "2026-05-07",
+    "content": "《宝性论》讲述了佛性的道理。一切众生都有佛性，都能成佛。只是因为被烦恼覆盖，所以不能显现。就像金矿中的黄金，虽然被矿石包裹，但黄金的本性没有改变。我们修行就是要去除烦恼的矿石，显现本有的佛性黄金。",
+    "createdAt": 1778105000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha72",
+    "userName": "文殊师利菩萨"
+  },
+  {
+    "id": "comment-073",
+    "verseId": "verse-001",
+    "date": "2026-05-06",
+    "content": "《金刚经》云：\"须菩提，若有人以满无量阿僧祇世界七宝，持用布施，若有善男子、善女人，发菩提心者，持于此经，乃至四句偈等，受持读诵，为人演说，其福胜彼。\"受持读诵《金刚经》的功德，远远超过七宝布施的功德。因为七宝布施是有漏的福报，而受持《金刚经》是无漏的智慧。",
+    "createdAt": 1778030691000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha73",
+    "userName": "普贤菩萨"
+  },
+  {
+    "id": "comment-074",
+    "verseId": "verse-041",
+    "date": "2026-05-06",
+    "content": "《大乘阿毗达磨集论》是一部重要的论典，汇集了大乘阿毗达磨的核心思想。学习这部论，可以帮助我们深入理解大乘佛法的义理，建立正确的大乘知见。佛法的修学，要从闻思修入手，多闻多思，才能有正确的修行。",
+    "createdAt": 1778018000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha74",
+    "userName": "观自在菩萨"
+  },
+  {
+    "id": "comment-075",
+    "verseId": "verse-014",
+    "date": "2026-05-05",
+    "content": "《圆觉经》云：\"居一切时，不起妄念；于诸妄心，亦不息灭；住妄想境，不加了知；于无了知，不辨真实。\"这是修行的很高境界。在一切时中，不起妄念，但对于妄心，也不要刻意去息灭，因为妄心的本性就是真心。只要不加分别，当下就是解脱。",
+    "createdAt": 1777944291000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha75",
+    "userName": "地藏王菩萨"
+  },
+  {
+    "id": "comment-076",
+    "verseId": "verse-042",
+    "date": "2026-05-05",
+    "content": "《入中论》是月称菩萨的重要论典，深入阐释了中观的思想。中观是佛法的核心，通达中观，就能破除一切邪见，趣入佛道。但中观的道理很深奥，需要我们反复学习，反复思维，才能逐渐理解。愿我能深入经藏，通达中观正见。",
+    "createdAt": 1777930000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha76",
+    "userName": "除盖障菩萨"
+  },
+  {
+    "id": "comment-077",
+    "verseId": "verse-006",
+    "date": "2026-05-04",
+    "content": "药师佛的第十二愿：\"愿我来世得菩提时，若诸有情，贫无衣服，蚊虻寒热，昼夜逼恼。若闻我名，专念受持，如其所好，即得种种上妙衣服，亦得一切宝庄严具，华鬘涂香，鼓乐众伎，随心所玩，皆令满足。\"药师佛的愿力真是广大，连衣服、宝物这些世俗的需求都能满足。",
+    "createdAt": 1777857891000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha77",
+    "userName": "虚空藏菩萨"
+  },
+  {
+    "id": "comment-078",
+    "verseId": "verse-043",
+    "date": "2026-05-04",
+    "content": "《现观庄严论》是弥勒菩萨的重要论典，详细解释了《般若经》的要义。般若智慧是成佛的母亲，没有般若智慧，就不能成就佛道。所以我们要努力学习般若法门，通达般若智慧，这样才能快速成就佛道。",
+    "createdAt": 1777845000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha78",
+    "userName": "金刚手菩萨"
+  },
+  {
+    "id": "comment-079",
+    "verseId": "verse-007",
+    "date": "2026-05-03",
+    "content": "普贤菩萨的第七愿：\"请佛住世\"。佛入涅槃，是因为众生的福报尽了。如果众生有足够的福报，佛就会久住世间。所以我们要常常请佛住世，请转法轮，这样佛法才能久住世间，众生才能得到利益。",
+    "createdAt": 1777771491000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha79",
+    "userName": "不退转菩萨"
+  },
+  {
+    "id": "comment-080",
+    "verseId": "verse-044",
+    "date": "2026-05-03",
+    "content": "《究竟一乘宝性论》是一部重要的论典，讲述了佛性和一乘的道理。一切众生都有佛性，都能成佛，这是大乘佛法的核心教义。虽然众生现在有烦恼，但只要精进修行，最终都能成就佛道。这给了我们极大的信心。",
+    "createdAt": 1777758000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha80",
+    "userName": "常精进菩萨"
+  },
+  {
+    "id": "comment-081",
+    "verseId": "verse-002",
+    "date": "2026-05-02",
+    "content": "今天抄《心经》，对\"度一切苦厄\"有了更深的理解。《心经》的功德真是不可思议，只要我们受持读诵，就能度脱一切苦厄。我发愿每日读诵《心经》，不仅为了自己离苦得乐，也为了一切众生都能离苦得乐。",
+    "createdAt": 1777685091000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha81",
+    "userName": "乐说无碍菩萨"
+  },
+  {
+    "id": "comment-082",
+    "verseId": "verse-045",
+    "date": "2026-05-02",
+    "content": "《分别缘起初胜法门经》详细解释了十二缘起的道理。十二缘起是佛教的核心教义，通达十二缘起，就能理解苦的因和苦的灭，以及灭苦的方法。十二缘起顺行是生死轮回，逆行是涅槃解脱。我们要修学十二缘起，从无明开始，逐步破除，最终获得解脱。",
+    "createdAt": 1777670000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha82",
+    "userName": "神通自在菩萨"
+  },
+  {
+    "id": "comment-083",
+    "verseId": "verse-008",
+    "date": "2026-05-01",
+    "content": "《阿弥陀经》云：\"若有善男子、善女人，闻说阿弥陀佛，执持名号，若一日、若二日、若三日、若四日、若五日、若六日、若七日，一心不乱。其人临命终时，阿弥陀佛与诸圣众，现在其前。\"念佛往生的条件很简单，就是执持名号，一心不乱。只要我们真信切愿，老实念佛，决定往生。",
+    "createdAt": 1777598691000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha83",
+    "userName": "光明遍照菩萨"
+  },
+  {
+    "id": "comment-084",
+    "verseId": "verse-046",
+    "date": "2026-05-01",
+    "content": "《妙法莲华经忧波提舍》是天亲菩萨对《法华经》的注释。学习这些注释，可以帮助我们更好地理解经文的含义。佛经的含义很深奥，我们自己读可能不容易理解，所以要多看祖师大德的注释，这样才能正确理解经文的义理。",
+    "createdAt": 1777585000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha84",
+    "userName": "月光菩萨"
+  },
+  {
+    "id": "comment-085",
+    "verseId": "verse-009",
+    "date": "2026-04-30",
+    "content": "《普门品》云：\"若复有人，临当被害，称观世音菩萨名者，彼所执刀杖，寻段段坏，而得解脱。\"观音菩萨的威神之力真是不可思议。只要我们至心称念观音菩萨名号，就能消除一切灾难，获得平安。我发愿每日称念观音菩萨名号，也劝大家多多称念。",
+    "createdAt": 1777512291000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha85",
+    "userName": "日光菩萨"
+  },
+  {
+    "id": "comment-086",
+    "verseId": "verse-047",
+    "date": "2026-04-30",
+    "content": "《金光明经》是一部重要的经典，有很多殊胜的功德。读诵这部经，可以消除业障，增长福报，保护国家和人民的平安。经中的忏悔品，可以帮助我们消除深重的罪业。愿我每日读诵《金光明经》，消除业障，增长善根。",
+    "createdAt": 1777500000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha86",
+    "userName": "持地菩萨"
+  },
+  {
+    "id": "comment-087",
+    "verseId": "verse-015",
+    "date": "2026-04-29",
+    "content": "《楞伽经》云：\"如来藏自性清净，转三十二相入于一切众生身中。\"原来我们的本性就是清净的如来藏，只是被无明烦恼覆盖了。修行就是要去除这些烦恼，显现本有的清净如来藏。这是多么殊胜的道理啊！",
+    "createdAt": 1777425891000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha87",
+    "userName": "虚空藏菩萨"
+  },
+  {
+    "id": "comment-088",
+    "verseId": "verse-048",
+    "date": "2026-04-29",
+    "content": "《大乘成业论》详细解释了业的道理。业有身业、口业、意业三种，其中意业是最重要的。因为身口二业都是由意业发动的。所以修行要从起心动念处入手，每一个念头都要善护念，不起恶念，只起善念。",
+    "createdAt": 1777413000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha88",
+    "userName": "功德林菩萨"
+  },
+  {
+    "id": "comment-089",
+    "verseId": "verse-003",
+    "date": "2026-04-28",
+    "content": "《法华经》的\"火宅喻\"，真是太形象了。三界就像一座火宅，充满了种种痛苦，但我们在里面贪着享乐，不知道要出离。佛就像一位大慈大悲的长者，用种种方便法门，引诱我们离开火宅，到达安全的地方。",
+    "createdAt": 1777339491000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha89",
+    "userName": "金刚幢菩萨"
+  },
+  {
+    "id": "comment-090",
+    "verseId": "verse-049",
+    "date": "2026-04-28",
+    "content": "《佛本行集经》讲述了佛陀从出生到成道的一生事迹。佛陀的一生，就是给我们示现如何修行，如何成佛。从太子出生，到出家修行，到降魔成道，到转法轮度众生，每一个阶段都是我们学习的榜样。",
+    "createdAt": 1777325000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha90",
+    "userName": "智胜菩萨"
+  },
+  {
+    "id": "comment-091",
+    "verseId": "verse-004",
+    "date": "2026-04-27",
+    "content": "《地藏经》中，佛嘱咐观世音菩萨，在弥勒菩萨成佛之前，要负责度化娑婆世界的众生。观音菩萨和我们娑婆世界的众生真是有大因缘。我们有什么苦难，只要称念观音菩萨的名号，就能得到解脱。这是多么大的恩德啊！",
+    "createdAt": 1777253091000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha91",
+    "userName": "善名称菩萨"
+  },
+  {
+    "id": "comment-092",
+    "verseId": "verse-050",
+    "date": "2026-04-27",
+    "content": "《正法念处经》详细描述了六道轮回的种种痛苦。读了这部经，才知道地狱的痛苦是多么的可怕，饿鬼的痛苦是多么的难忍，畜生的痛苦是多么的悲哀，人道的痛苦是多么的众多，阿修罗的痛苦是多么的嗔恨，天道的痛苦是多么的放逸。只有出离三界，才能获得真正的安乐。",
+    "createdAt": 1777240000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha92",
+    "userName": "贤护菩萨"
+  },
+  {
+    "id": "comment-093",
+    "verseId": "verse-011",
+    "date": "2026-04-26",
+    "content": "《念佛圆通章》云：\"若众生心，忆佛念佛，现前当来，必定见佛，去佛不远。不假方便，自得心开。\"念佛真是最殊胜的法门，不需要其他方便，只要一句佛号念到底，就能自然开悟，往生净土。",
+    "createdAt": 1777166691000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha93",
+    "userName": "网明菩萨"
+  },
+  {
+    "id": "comment-094",
+    "verseId": "verse-051",
+    "date": "2026-04-26",
+    "content": "《大般涅槃经》是佛陀的最后开示，讲述了佛性、涅槃的道理。经中说：\"一切众生悉有佛性，如来常住无有变易。\"这是多么令人振奋的消息！一切众生都有佛性，都能成佛，只要我们精进修行，就能证得涅槃，成就佛道。",
+    "createdAt": 1777153000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha94",
+    "userName": "明相菩萨"
+  },
+  {
+    "id": "comment-095",
+    "verseId": "verse-012",
+    "date": "2026-04-25",
+    "content": "六祖云：\"常自见己过，与道即相当。\"修行要常常反省自己的过错，不要看别人的过失。看到别人的过错，要提醒自己不要犯同样的错误；看到别人的优点，要学习并随喜赞叹。这样才能快速进步。",
+    "createdAt": 1777080291000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha95",
+    "userName": "光明菩萨"
+  },
+  {
+    "id": "comment-096",
+    "verseId": "verse-052",
+    "date": "2026-04-25",
+    "content": "《佛说无量寿经》详细介绍了阿弥陀佛的四十八愿。每一愿都是为了度化众生，每一愿都是不可思议的。第十八愿\"十念必生愿\"，更是净土法门的核心。只要我们相信有极乐世界，愿意往生，执持名号，临命终时十念乃至一念，就能往生。",
+    "createdAt": 1777065000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha96",
+    "userName": "海德菩萨"
+  },
+  {
+    "id": "comment-097",
+    "verseId": "verse-005",
+    "date": "2026-04-24",
+    "content": "《楞严经》中，佛说\"三种渐次\"：第一，修习除其助因，就是要断除五辛；第二，真修刳其正性，就是要断除淫杀；第三，增进违其现业，就是要转变现前的业力。这三种渐次是修行的基础，我们要认真修学。",
+    "createdAt": 1776993891000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha97",
+    "userName": "海德藏菩萨"
+  },
+  {
+    "id": "comment-098",
+    "verseId": "verse-053",
+    "date": "2026-04-24",
+    "content": "《佛说观无量寿佛经》是净土三经之一，详细介绍了十六观法。从日观、水观、地观，到观西方三圣，最后是往生九品。这部经告诉我们，往生净土有不同的品位，上品往生见佛闻法很快就能成佛，下品往生虽然需要在莲华中住满一劫，但最终也能成佛。",
+    "createdAt": 1776980000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha98",
+    "userName": "香象菩萨"
+  },
+  {
+    "id": "comment-099",
+    "verseId": "verse-001",
+    "date": "2026-04-23",
+    "content": "《金刚经》云：\"一切有为法，如梦幻泡影，如露亦如电，应作如是观。\"一切有为法都是生灭无常的，就像梦境、幻术、水泡、影子，又像露水、闪电一样短暂。我们要常常这样观照，对世间的一切不生贪着，这样才能出离生死。",
+    "createdAt": 1776907491000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha99",
+    "userName": "香光菩萨"
+  },
+  {
+    "id": "comment-100",
+    "verseId": "verse-054",
+    "date": "2026-04-23",
+    "content": "《大乘本生心地观经》讲述了四种报恩：父母恩、众生恩、国王恩、三宝恩。我们要常常感恩父母的养育之恩，感恩众生的帮助之恩，感恩国王的保护之恩，感恩三宝的教化之恩。有了感恩的心，才能生起慈悲心，才能修学佛法。",
+    "createdAt": 1776893000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha100",
+    "userName": "贤首菩萨"
+  },
+  {
+    "id": "comment-101",
+    "verseId": "verse-002",
+    "date": "2026-04-22",
+    "content": "今天抄《心经》，完成了第一百遍。一百遍下来，对经文的含义有了更深的理解。每一遍都有新的收获，每一遍都有新的感悟。《心经》虽然只有二百六十个字，但包含了佛法的核心要义。继续努力，争取抄到一千遍。",
+    "createdAt": 1776821091000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha101",
+    "userName": "妙德菩萨"
+  },
+  {
+    "id": "comment-102",
+    "verseId": "verse-055",
+    "date": "2026-04-22",
+    "content": "《僧伽吒经》是一部非常殊胜的经典，只要听闻这部经的名字，就能消除无量的罪业。经中说：\"若有众生，闻此法门，生信解心，是人速得阿耨多罗三藐三菩提。\"可见这部经的功德是多么的不可思议。愿大家都能听闻受持这部经。",
+    "createdAt": 1776805000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha102",
+    "userName": "上首菩萨"
+  },
+  {
+    "id": "comment-103",
+    "verseId": "verse-006",
+    "date": "2026-04-21",
+    "content": "药师佛的\"疗愈一切众生病愿\"，真是太伟大了。世间有很多人被疾病所困扰，身心备受痛苦。只要至诚称念药师佛的名号，就能得到药师佛的加持，消除疾病，身心安乐。愿我也能像药师佛一样，发愿疗愈一切众生的身心疾病。",
+    "createdAt": 1776734691000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha103",
+    "userName": "智德菩萨"
+  },
+  {
+    "id": "comment-104",
+    "verseId": "verse-056",
+    "date": "2026-04-21",
+    "content": "《佛说甚深大回向经》讲述了回向的道理。我们所作的一切功德，都要回向给法界一切众生，这样功德才会广大，才会无尽。如果只回向给自己或自己的家人，功德就很有限。愿我所作的一切功德，都回向给法界一切众生，愿他们都能离苦得乐，往生净土。",
+    "createdAt": 1776720000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha104",
+    "userName": "功德相菩萨"
+  },
+  {
+    "id": "comment-105",
+    "verseId": "verse-008",
+    "date": "2026-04-20",
+    "content": "《阿弥陀经》云：\"舍利弗，极乐国土，成就如是功德庄严。\"每次抄到这里，都对极乐世界充满了向往。那里没有三恶道的痛苦，没有生老病死的痛苦，只有种种的安乐。那里的众生，每天都在听佛说法，都在修行菩萨道。愿我临命终时，决定往生极乐世界，见佛闻法，永不退转。",
+    "createdAt": 1776648291000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha105",
+    "userName": "小转轮王菩萨"
+  },
+  {
+    "id": "comment-106",
+    "verseId": "verse-057",
+    "date": "2026-04-20",
+    "content": "《佛说大方广善巧方便经》讲述了菩萨的善巧方便度化众生的道理。菩萨度化众生，不局限于一种方式，而是根据众生的根性和喜好，用种种方便法门来引导他们。有的用财布施，有的用法布施，有的用无畏布施，有的用神通，有的用智慧。我们要学习菩萨的善巧方便，度化更多的众生。",
+    "createdAt": 1776633000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha106",
+    "userName": "大转轮王菩萨"
+  },
+  {
+    "id": "comment-107",
+    "verseId": "verse-007",
+    "date": "2026-04-19",
+    "content": "普贤菩萨的第九愿：\"恒顺众生\"。这是多么难行的愿啊！众生有种种的习气，种种的烦恼，我们要恒顺他们，不容易啊！但这正是菩萨的修行之处。在恒顺众生的过程中，放下自己的我执，培养自己的耐心和慈悲心。愿我能学习普贤菩萨，恒顺一切众生。",
+    "createdAt": 1776561891000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha107",
+    "userName": "宝印手菩萨"
+  },
+  {
+    "id": "comment-108",
+    "verseId": "verse-058",
+    "date": "2026-04-19",
+    "content": "《佛说转女身经》讲述了女人如何转女成男，快速成佛的道理。女人因为有五障，所以修行比男人困难。但这部经告诉我们，只要发菩提心，修菩萨行，就能转女成男，快速成佛。这给了女众很大的信心。不论男女，只要发菩提心，都能成就佛道。",
+    "createdAt": 1776545000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha108",
+    "userName": "宝手菩萨"
+  },
+  {
+    "id": "comment-109",
+    "verseId": "verse-009",
+    "date": "2026-04-18",
+    "content": "《普门品》云：\"若三千大千国土，满中怨贼，有一商主，将诸商人，赍持重宝，经过险路，其中一人，作是唱言：诸善男子，勿得恐怖，汝等应当一心称观世音菩萨名号，是菩萨能以无畏施于众生，汝等若称名者，于此怨贼，当得解脱。\"观音菩萨真是我们的依怙，在我们遇到困难时，只要称念他的名号，就能得到解脱。",
+    "createdAt": 1776475491000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha109",
+    "userName": "宝掌菩萨"
+  },
+  {
+    "id": "comment-110",
+    "verseId": "verse-059",
+    "date": "2026-04-18",
+    "content": "《佛说宝雨经》是一部非常殊胜的经典，经中佛陀为了利益一切众生，降下种种法宝之雨。有的众生听了经后，获得了须陀洹果、斯陀含果、阿那含果、阿罗汉果；有的众生发了辟支佛心；有的众生发了无上正等正觉心。可见这部经的功德是多么的广大。",
+    "createdAt": 1776460000000,
+    "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=buddha110",
+    "userName": "宝冠菩萨"
+  }
+]
