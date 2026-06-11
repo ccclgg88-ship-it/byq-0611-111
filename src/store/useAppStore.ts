@@ -1,5 +1,6 @@
 import { create } from 'zustand';
-import type { Verse, Comment, UserPractice } from '@/types';
+import type { Verse, Comment, UserPractice, DayDetail, FavoriteEntry, FontSize } from '@/types';
+import type { AchievementDefinition } from '@/types/achievement';
 import verses from '@/../mock/verses.json';
 import comments from '@/../mock/comments.json';
 import {
@@ -8,10 +9,22 @@ import {
   hasMeritedToday,
   addMerit,
   addCopyingComment,
+  computeStreakDays,
+  getDayDetail,
+  loadFavorites,
+  toggleFavoriteByVerse,
+  removeFavoriteById,
+  batchRemoveFavorites,
+  isVerseFavorited,
+  loadFontSize,
+  saveFontSize,
+  removeFavoriteByVerseId,
+  clearAllFavorites,
 } from '@/utils/storageSchema';
+import { syncAchievements } from '@/utils/achievementEngine';
 import { pickVerse } from '@/utils/versePicker';
 import { filterBadWords, BADWORD_ERROR_MESSAGE } from '@/utils/badwordFilter';
-import { isTomorrow as checkIsTomorrow } from '@/utils/dateUtils';
+import { isTomorrow as checkIsTomorrow, getTodayString } from '@/utils/dateUtils';
 
 interface AppState {
   currentDate: string;
@@ -22,6 +35,11 @@ interface AppState {
   writingMode: 'horizontal' | 'vertical';
   sidebarOpen: boolean;
   userPractice: UserPractice;
+  streakDays: number;
+  achievementPanelOpen: boolean;
+  unlockToastQueue: AchievementDefinition[];
+  fontSize: FontSize;
+  favorites: FavoriteEntry[];
 }
 
 interface AppActions {
@@ -37,6 +55,18 @@ interface AppActions {
   loadVerseForDate: (date: string) => Promise<void>;
   handleMerit: () => Promise<void>;
   submitCopying: (content: string) => Promise<{ success: boolean; message: string }>;
+  navigateToDate: (date: string) => void;
+  getDayDetailForDate: (date: string) => DayDetail | null;
+  openAchievementPanel: () => void;
+  closeAchievementPanel: () => void;
+  checkAchievements: () => void;
+  dismissUnlockToast: () => void;
+  setFontSize: (size: FontSize) => void;
+  toggleFavorite: (verse: Verse) => boolean;
+  removeFavorite: (favoriteId: string) => void;
+  batchUnfavorite: (favoriteIds: string[]) => void;
+  clearFavorites: () => void;
+  isFavorited: (verseId: string) => boolean;
 }
 
 type AppStore = AppState & AppActions;
@@ -49,6 +79,11 @@ const getTodayDate = (): string => {
   return `${year}-${month}-${day}`;
 };
 
+const initialPractice = loadUserPractice();
+const initialToday = getTodayString();
+const initialFavorites = loadFavorites();
+const initialFontSize = loadFontSize();
+
 export const useAppStore = create<AppStore>((set, get) => ({
   currentDate: getTodayDate(),
   selectedVerse: null,
@@ -57,7 +92,12 @@ export const useAppStore = create<AppStore>((set, get) => ({
   comments: [],
   writingMode: 'vertical',
   sidebarOpen: false,
-  userPractice: loadUserPractice(),
+  userPractice: initialPractice,
+  streakDays: computeStreakDays(initialPractice, initialToday),
+  achievementPanelOpen: false,
+  unlockToastQueue: [],
+  fontSize: initialFontSize,
+  favorites: initialFavorites,
 
   setCurrentDate: (date: string) => set({ currentDate: date }),
 
@@ -72,6 +112,11 @@ export const useAppStore = create<AppStore>((set, get) => ({
 
   setWritingMode: (mode: 'horizontal' | 'vertical') => set({ writingMode: mode }),
 
+  setFontSize: (size: FontSize) => {
+    saveFontSize(size);
+    set({ fontSize: size });
+  },
+
   toggleSidebar: () => set((state) => ({ sidebarOpen: !state.sidebarOpen })),
 
   setSidebarOpen: (open: boolean) => set({ sidebarOpen: open }),
@@ -79,6 +124,31 @@ export const useAppStore = create<AppStore>((set, get) => ({
   hasTodayMerited: () => {
     const { currentDate, userPractice } = get();
     return hasMeritedToday(currentDate, userPractice);
+  },
+
+  openAchievementPanel: () => set({ achievementPanelOpen: true }),
+
+  closeAchievementPanel: () => set({ achievementPanelOpen: false }),
+
+  dismissUnlockToast: () =>
+    set((state) => ({ unlockToastQueue: state.unlockToastQueue.slice(1) })),
+
+  checkAchievements: () => {
+    const { userPractice, streakDays, unlockToastQueue } = get();
+    const todayStr = getTodayString();
+    const { practice: updated, newlyUnlocked } = syncAchievements(
+      userPractice,
+      streakDays,
+      todayStr
+    );
+
+    if (newlyUnlocked.length === 0) return;
+
+    saveUserPractice(updated);
+    set({
+      userPractice: updated,
+      unlockToastQueue: [...unlockToastQueue, ...newlyUnlocked],
+    });
   },
 
   loadVerseForDate: async (date: string) => {
@@ -124,10 +194,14 @@ export const useAppStore = create<AppStore>((set, get) => ({
     const updatedPractice = addMerit(currentDate, selectedVerse.id, userPractice);
     saveUserPractice(updatedPractice);
 
+    const todayStr = getTodayString();
     set((state) => ({
       userPractice: updatedPractice,
       meritCount: state.meritCount + 1,
+      streakDays: computeStreakDays(updatedPractice, todayStr),
     }));
+
+    get().checkAchievements();
   },
 
   submitCopying: async (content: string) => {
@@ -177,6 +251,50 @@ export const useAppStore = create<AppStore>((set, get) => ({
       comments: [newComment, ...state.comments],
     }));
 
+    get().checkAchievements();
+
     return { success: true, message: '抄写成功，功德无量！' };
+  },
+
+  navigateToDate: (date: string) => {
+    const { sidebarOpen, loadVerseForDate } = get();
+    if (sidebarOpen) {
+      set({ sidebarOpen: false });
+    }
+    loadVerseForDate(date);
+  },
+
+  getDayDetailForDate: (date: string) => {
+    const { userPractice } = get();
+    return getDayDetail(date, userPractice);
+  },
+
+  toggleFavorite: (verse: Verse) => {
+    const { favorites } = get();
+    const result = toggleFavoriteByVerse(verse, favorites);
+    set({ favorites: result.favorites });
+    return result.added;
+  },
+
+  removeFavorite: (favoriteId: string) => {
+    const { favorites } = get();
+    const updated = removeFavoriteById(favoriteId, favorites);
+    set({ favorites: updated });
+  },
+
+  batchUnfavorite: (favoriteIds: string[]) => {
+    const { favorites } = get();
+    const updated = batchRemoveFavorites(favoriteIds, favorites);
+    set({ favorites: updated });
+  },
+
+  clearFavorites: () => {
+    const updated = clearAllFavorites();
+    set({ favorites: updated });
+  },
+
+  isFavorited: (verseId: string) => {
+    const { favorites } = get();
+    return isVerseFavorited(verseId, favorites);
   },
 }));

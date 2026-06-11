@@ -1,15 +1,27 @@
 import { useEffect, useState, useMemo } from 'react';
-import { X, Flower2, BookOpen, CalendarCheck, Calendar } from 'lucide-react';
+import { X, Flower2, BookOpen, CalendarCheck, Calendar, Flame, Hash } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useAppStore } from '@/store/useAppStore';
 import { formatDisplayDate, getTodayString } from '@/utils/dateUtils';
 import { hasMeritedToday } from '@/utils/storageSchema';
 import StatItem from './StatItem';
+import PracticeHeatmap from './PracticeHeatmap';
+import DayDetailModal from './DayDetailModal';
+import AchievementSummary from '@/components/Achievement/AchievementSummary';
 
 export default function MeritSidebar() {
-  const { sidebarOpen, toggleSidebar, userPractice, currentDate } = useAppStore();
+  const {
+    sidebarOpen,
+    toggleSidebar,
+    userPractice,
+    currentDate,
+    streakDays,
+    navigateToDate,
+  } = useAppStore();
+
   const [isMobile, setIsMobile] = useState(false);
   const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
+  const [selectedDate, setSelectedDate] = useState<string | null>(null);
 
   const todayMerited = useMemo(
     () => hasMeritedToday(currentDate, userPractice),
@@ -33,7 +45,13 @@ export default function MeritSidebar() {
 
   useEffect(() => {
     const handleEscape = (e: KeyboardEvent) => {
-      if (e.key === 'Escape' && sidebarOpen) toggleSidebar();
+      if (e.key === 'Escape') {
+        if (selectedDate) {
+          setSelectedDate(null);
+        } else if (sidebarOpen) {
+          toggleSidebar();
+        }
+      }
     };
     if (sidebarOpen) {
       document.addEventListener('keydown', handleEscape);
@@ -43,7 +61,7 @@ export default function MeritSidebar() {
       document.removeEventListener('keydown', handleEscape);
       document.body.style.overflow = '';
     };
-  }, [sidebarOpen, toggleSidebar]);
+  }, [sidebarOpen, toggleSidebar, selectedDate]);
 
   const handleOverlayClick = (e: React.MouseEvent) => {
     if (e.target === e.currentTarget && sidebarOpen) toggleSidebar();
@@ -51,6 +69,15 @@ export default function MeritSidebar() {
 
   const handleClose = () => {
     if (sidebarOpen) toggleSidebar();
+  };
+
+  const handleDateClick = (date: string) => {
+    setSelectedDate(date);
+  };
+
+  const handleNavigateToDate = (date: string) => {
+    setSelectedDate(null);
+    navigateToDate(date);
   };
 
   const today = getTodayString();
@@ -84,7 +111,7 @@ export default function MeritSidebar() {
               <div className="w-10 h-10 rounded-full bg-zen-ochre/10 flex items-center justify-center">
                 <Flower2 className="w-5 h-5 text-zen-ochre" />
               </div>
-              <h2 className="text-xl font-serif font-bold text-zen-ink">修行统计</h2>
+              <h2 className="text-xl font-serif font-bold text-zen-ink">修行日历</h2>
             </div>
             <button
               onClick={handleClose}
@@ -131,7 +158,7 @@ export default function MeritSidebar() {
 
             <div className="space-y-3">
               <h3 className="text-sm font-medium text-zen-ink-light tracking-wide">累计修行</h3>
-              <div className="grid grid-cols-2 gap-4">
+              <div className="grid grid-cols-2 gap-3">
                 <StatItem
                   icon={Flower2}
                   value={userPractice.meritDays.length}
@@ -143,6 +170,31 @@ export default function MeritSidebar() {
                   value={userPractice.copyingCount}
                   label="抄经次数"
                 />
+                <StatItem
+                  icon={Flame}
+                  value={streakDays}
+                  label="连续随喜"
+                  highlighted={streakDays >= 7}
+                />
+                <StatItem
+                  icon={Hash}
+                  value={userPractice.cumulativeMeritCount}
+                  label="累计随喜"
+                />
+              </div>
+              {streakDays >= 7 && (
+                <div className="text-center text-xs text-zen-ochre mt-1">
+                  🔥 连续修行 {streakDays} 天，精进不懈！
+                </div>
+              )}
+            </div>
+
+            <AchievementSummary />
+
+            <div className="space-y-3">
+              <h3 className="text-sm font-medium text-zen-ink-light tracking-wide">修行日历</h3>
+              <div className="bg-zen-cream rounded-xl p-3 border border-zen-line/50">
+                <PracticeHeatmap onDateClick={handleDateClick} />
               </div>
             </div>
           </div>
@@ -152,6 +204,14 @@ export default function MeritSidebar() {
           </footer>
         </div>
       </aside>
+
+      {selectedDate && (
+        <DayDetailModal
+          date={selectedDate}
+          onClose={() => setSelectedDate(null)}
+          onNavigate={handleNavigateToDate}
+        />
+      )}
     </>
   );
 }
