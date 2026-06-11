@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { cn } from '@/lib/utils';
 import { useAppStore } from '@/store/useAppStore';
+import { isTomorrow as checkIsTomorrow } from '@/utils/dateUtils';
 
 function LotusIcon({ className }: { className?: string }) {
   return (
@@ -25,12 +26,13 @@ function LotusIcon({ className }: { className?: string }) {
 }
 
 export default function MeritButton() {
-  const { meritCount, handleMerit, hasTodayMerited, isLoading, selectedVerse } =
+  const { meritCount, handleMerit, hasTodayMerited, isLoading, selectedVerse, currentDate } =
     useAppStore();
   const [isSubmitting, setIsSubmitting] = useState(false);
 
   const hasMerited = hasTodayMerited();
-  const isDisabled = hasMerited || isSubmitting || isLoading || !selectedVerse;
+  const isTomorrowDate = checkIsTomorrow(currentDate);
+  const isDisabled = hasMerited || isSubmitting || isLoading || !selectedVerse || isTomorrowDate;
 
   const handleClick = async () => {
     if (isDisabled) return;
@@ -42,6 +44,12 @@ export default function MeritButton() {
     }
   };
 
+  const getButtonText = () => {
+    if (isTomorrowDate) return '明日揭晓';
+    if (hasMerited) return '已随喜';
+    return '随喜赞叹';
+  };
+
   return (
     <div className="flex flex-col items-center gap-3">
       <button
@@ -51,11 +59,13 @@ export default function MeritButton() {
           'relative w-16 h-16 rounded-full transition-all duration-500',
           'flex items-center justify-center',
           'shadow-lg hover:shadow-xl active:scale-95',
-          hasMerited
+          isTomorrowDate
+            ? 'bg-zen-line text-zen-ink-light cursor-not-allowed'
+            : hasMerited
             ? 'bg-zen-line text-zen-ink-light cursor-not-allowed'
             : 'bg-zen-vermillion text-white hover:bg-zen-vermillion-light'
         )}
-        aria-label={hasMerited ? '已随喜' : '随喜'}
+        aria-label={getButtonText()}
       >
         <LotusIcon className="w-7 h-7" />
         {meritCount > 0 && (
@@ -67,10 +77,10 @@ export default function MeritButton() {
       <span
         className={cn(
           'text-sm font-medium transition-colors duration-300',
-          hasMerited ? 'text-zen-ink-light' : 'text-zen-vermillion'
+          hasMerited || isTomorrowDate ? 'text-zen-ink-light' : 'text-zen-vermillion'
         )}
       >
-        {hasMerited ? '已随喜' : '随喜赞叹'}
+        {getButtonText()}
       </span>
     </div>
   );

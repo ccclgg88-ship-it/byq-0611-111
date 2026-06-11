@@ -1,5 +1,6 @@
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
 import { useAppStore } from '@/store/useAppStore';
+import { isTomorrow as checkIsTomorrow } from '@/utils/dateUtils';
 import type { Verse, Comment, UserPractice } from '@/types';
 
 interface UseVerseReturn {
@@ -45,8 +46,17 @@ export function useVerse(): UseVerseReturn {
     submitCopying,
   } = useAppStore();
 
+  const loadedDatesRef = useRef<Set<string>>(new Set());
+
   useEffect(() => {
-    if (!selectedVerse && !isLoading) {
+    const isTomorrowDate = checkIsTomorrow(currentDate);
+    const hasLoaded = loadedDatesRef.current.has(currentDate);
+    if (!selectedVerse && !isLoading && !hasLoaded) {
+      loadedDatesRef.current.add(currentDate);
+      loadVerseForDate(currentDate);
+    }
+    if (isTomorrowDate && !hasLoaded) {
+      loadedDatesRef.current.add(currentDate);
       loadVerseForDate(currentDate);
     }
   }, [currentDate, selectedVerse, isLoading, loadVerseForDate]);

@@ -1,8 +1,9 @@
 import { useState, useRef, useCallback, useMemo } from 'react';
-import { MessageCircle } from 'lucide-react';
+import { MessageCircle, CalendarClock } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useAppStore } from '@/store/useAppStore';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
+import { isTomorrow as checkIsTomorrow } from '@/utils/dateUtils';
 import CommentItem from './CommentItem';
 import Empty from '@/components/Empty';
 
@@ -11,10 +12,11 @@ const ITEM_HEIGHT = 120;
 const BUFFER_COUNT = 5;
 
 export default function CommentWall() {
-  const { comments, isLoading } = useAppStore();
+  const { comments, isLoading, currentDate } = useAppStore();
   const reducedMotion = useReducedMotion();
   const containerRef = useRef<HTMLDivElement>(null);
   const [scrollTop, setScrollTop] = useState(0);
+  const isTomorrowDate = checkIsTomorrow(currentDate);
 
   const sortedComments = useMemo(
     () => [...comments].sort((a, b) => b.createdAt - a.createdAt),
@@ -63,6 +65,25 @@ export default function CommentWall() {
                 </div>
               </div>
             ))}
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  if (isTomorrowDate) {
+    return (
+      <div className="w-full max-w-3xl mx-auto">
+        <div className="bg-zen-cream rounded-2xl border border-zen-line shadow-zen overflow-hidden">
+          <div className="flex items-center justify-between p-4 border-b border-zen-line/50 bg-zen-ochre/5">
+            <h3 className="text-lg font-medium text-zen-ink flex items-center gap-2">
+              <MessageCircle className="w-5 h-5 text-zen-ochre" />
+              互动墙
+            </h3>
+          </div>
+          <div className="flex flex-col items-center justify-center text-center py-16 opacity-60">
+            <CalendarClock className="w-12 h-12 text-zen-ink-light mb-4" />
+            <p className="text-sm text-zen-ink-light">明日偈语揭晓后即可查看同修心得</p>
           </div>
         </div>
       </div>

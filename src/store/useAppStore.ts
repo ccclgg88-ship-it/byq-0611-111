@@ -11,6 +11,7 @@ import {
 } from '@/utils/storageSchema';
 import { pickVerse } from '@/utils/versePicker';
 import { filterBadWords, BADWORD_ERROR_MESSAGE } from '@/utils/badwordFilter';
+import { isTomorrow as checkIsTomorrow } from '@/utils/dateUtils';
 
 interface AppState {
   currentDate: string;
@@ -87,6 +88,17 @@ export const useAppStore = create<AppStore>((set, get) => ({
     setCurrentDate(date);
 
     await new Promise((resolve) => setTimeout(resolve, 800));
+
+    const isTomorrowDate = checkIsTomorrow(date);
+
+    if (isTomorrowDate) {
+      set({
+        selectedVerse: null,
+        comments: [],
+        isLoading: false,
+      });
+      return;
+    }
 
     const verse = pickVerse(date, verses as Verse[]);
     const dateComments = (comments as Comment[]).filter((c) => c.date === date);

@@ -16,10 +16,11 @@ export default function DateNavigator() {
   const yesterday = getYesterday(currentDate);
   const tomorrow = getTomorrow(currentDate);
   const todayStr = getTodayString();
-  const isTomorrowDisabled = isTomorrow(currentDate) || currentDate > todayStr;
+  const canGoTomorrow = !isTomorrow(currentDate);
+  const isOnTomorrow = isTomorrow(currentDate);
 
   const handleDateChange = async (date: string) => {
-    if (isLoading || (isTomorrow(date) && date > todayStr)) return;
+    if (isLoading) return;
     await loadVerseForDate(date);
   };
 
@@ -43,14 +44,14 @@ export default function DateNavigator() {
           <h2 className="text-lg font-medium text-zen-ink">
             {formatDisplayDate(currentDate)}
           </h2>
-          {isTomorrowDisabled && (
+          {isOnTomorrow && (
             <p className="text-xs text-zen-ink-light mt-1">明日偈语，届时揭晓</p>
           )}
         </div>
 
         <button
           onClick={() => handleDateChange(tomorrow)}
-          disabled={isLoading || isTomorrowDisabled}
+          disabled={isLoading || !canGoTomorrow}
           className={cn(
             'flex items-center gap-1 px-4 py-2 rounded-lg transition-all duration-300',
             'text-zen-ink-light hover:text-zen-ochre hover:bg-zen-ochre/5',

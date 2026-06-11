@@ -1,14 +1,16 @@
 import { useState } from 'react';
-import { CheckCircle2, AlertCircle, Send } from 'lucide-react';
+import { CheckCircle2, AlertCircle, Send, CalendarClock } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useAppStore } from '@/store/useAppStore';
 import { containsBadword, BADWORD_ERROR_MESSAGE } from '@/utils/badwordFilter';
+import { isTomorrow as checkIsTomorrow } from '@/utils/dateUtils';
 
 const MIN_LENGTH = 20;
 const MAX_LENGTH = 500;
 
 export default function CopyingForm() {
-  const { submitCopying, selectedVerse, isLoading } = useAppStore();
+  const { submitCopying, selectedVerse, isLoading, currentDate } = useAppStore();
+  const isTomorrowDate = checkIsTomorrow(currentDate);
   const [content, setContent] = useState('');
   const [error, setError] = useState<string | null>(null);
   const [success, setSuccess] = useState<string | null>(null);
@@ -63,6 +65,20 @@ export default function CopyingForm() {
     if (isTooShort) return 'text-zen-ochre';
     return 'text-zen-ink-light';
   };
+
+  if (isTomorrowDate) {
+    return (
+      <div className="w-full max-w-3xl mx-auto">
+        <div className="bg-zen-cream rounded-2xl p-8 border border-zen-line shadow-zen">
+          <div className="flex flex-col items-center justify-center text-center py-8 opacity-60">
+            <CalendarClock className="w-12 h-12 text-zen-ink-light mb-4" />
+            <h3 className="text-lg font-medium text-zen-ink mb-2">明日抄经，敬请期待</h3>
+            <p className="text-sm text-zen-ink-light">明日偈语揭晓后即可打卡抄经</p>
+          </div>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="w-full max-w-3xl mx-auto">
